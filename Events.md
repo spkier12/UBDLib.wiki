@@ -5,8 +5,6 @@ bot.on('ready', async(botdata: any) => {
 })```
 
 Message event is called whenever someone writes anything meaningful in discord
-```
-bot.on('message', async(messagedata: any, content: string) => {
+```bot.on('message', async(messagedata: any, content: string) => {
     console.log(`${messagedata.author.username} Wrote: ${content}`)
-})
-```
+})```
