@@ -32,8 +32,6 @@ bot.on('message', async(messagedata: any, content: string) => {
     if (messagedata.author.id === botid) return
 
     // Send a embeded message to a provided channel
-
-
-    await send(messagedata.channel_id, "My Fancy Message i wanna send", embed)
+    await send(messagedata.channel_id, "My Fancy Message i wanna send", null)
 })
 ````
