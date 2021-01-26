@@ -1,3 +1,5 @@
+Example import `import { bot, auth, sendmsg, gateway} from 'https://raw.githubusercontent.com/spkier12/UBDLib/main/mod.ts'`
+
 In order to use the library you need to import a few things
 Here is a list of what you can import from this library and what they all do:
 
