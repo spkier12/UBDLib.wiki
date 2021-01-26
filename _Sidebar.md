@@ -7,4 +7,7 @@
 ***
 [What do the imports mean?](https://github.com/spkier12/UBDLib/wiki/What-can-i-Import--what-do-they-mean)
 ***
-[What data can i get form messagedata?](https://github.com/spkier12/UBDLib/wiki/What-data-can-i-get-from-messagedata-variable%3F)
+[What data can i get from messagedata?](https://github.com/spkier12/UBDLib/wiki/What-data-can-i-get-from-messagedata-variable%3F)
+
+***
+
