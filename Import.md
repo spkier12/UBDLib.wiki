@@ -32,10 +32,21 @@ await auth(channelid)
 
 ***
 
-sendmsg //You can send a normal message back to the desired discord channel
-example: 
+send let's you send either text message or embed or both
+if you write null where it says embed it will only send what's inside "ctx"
 ````
-await sendmsg("Hello World", MyChannelId)
+    // Send a embeded message to a provided channel
+    const embed = {
+        "title": "This is a tittle",
+        "description": "This is a description",
+        "fields": [
+            {"name": "name of field1", "value": "value of field 1", "inline": true},
+            {"name": "name of field2", "value": "value of field 2", "inline": true}
+        ]
+    }
+
+
+    await send(messagedata.channel_id, "ctx", embed)
 ````
 ***
 
