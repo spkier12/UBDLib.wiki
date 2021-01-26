@@ -3,6 +3,8 @@ Example import `import { bot, auth, sendmsg, gateway} from 'https://raw.githubus
 In order to use the library you need to import a few things
 Here is a list of what you can import from this library and what they all do:
 
+***
+
 bot //Let's you listen to events 
 example: `bot.on('ready', async(botdata: any) => {})`
 example2: `bot.on('message', async(messagedata: any, content: string) => {})`
