@@ -27,7 +27,11 @@ example: `await sendmsg("Hello World", MyChannelId)` where my channel id is a st
 
 
 gateway //This gives you direct access to the gateway to perform stuff however only exported option that is required aswell is example: 
-`gateway.login("MyTokenHere")`
+`gateway.login({
+    "token": "mytokenhere",
+    "debug": true
+})`
 this is needed to login to discord gateway with a provided token for your bot
+Enable debug if you wish to recive all logging regarding gateway etc..
 
 ***
