@@ -16,10 +16,6 @@ Once the bot is ready let us know
 ````
 bot.on('ready', async(botdata: any) => {
     console.log(`Bot: ${botdata.username} is now online`)
-
-    // Authenticate with the REstAPI choose a random discord text channel id where guild has the bot
-    await auth('790181142711631872')
-
 })
 ````
 // On every message give us the messagedata we can listen to and content give us the msg in pure string
