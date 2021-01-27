@@ -18,13 +18,12 @@ bot.on('ready', async(botdata: any) => {
     console.log(`Bot: ${botdata.username} is now online`)
 })
 ````
-// On every message give us the messagedata we can listen to and content give us the msg in pure string
-// Note: messagedata.content is the same as just content
+On every message give us the messagedata we can listen to and get content
 
 ````
 bot.on('message', async(msg: any) => {
 
     // Send a msg to a channel
-    await ctx.send(msg.channel_id, "My Fancy Message i wanna send")
+    await ctx.send(msg.channel_id, msg.content)
 })
 ````
