@@ -1,7 +1,7 @@
 // Import the bot to listen to events, import auth to authenticate to RestAPI, import sendmsg to send simple msg to -
 // provided channel and import gateway so we can login with a provided token
 ````
-import { bot, auth, send, gateway} from 'https://raw.githubusercontent.com/spkier12/UBDLib/mod.ts'
+import { bot, ctx, gateway} from 'https://raw.githubusercontent.com/spkier12/UBDLib/mod.ts'
 ````
 
 Login to the gateway using a provided settings that is available
@@ -26,12 +26,12 @@ bot.on('ready', async(botdata: any) => {
 // Note: messagedata.content is the same as just content
 
 ````
-bot.on('message', async(messagedata: any, content: string) => {
+bot.on('message', async(msg: any) => {
 
     // If message content author id is equal to the bot it then do nothing...
-    if (messagedata.author.id === botid) return
+    if (msg.author.id === botid) return
 
     // Send a embeded message to a provided channel
-    await send(messagedata.channel_id, "My Fancy Message i wanna send", null)
+    await ctx.send(msg.channel_id, "My Fancy Message i wanna send")
 })
 ````
