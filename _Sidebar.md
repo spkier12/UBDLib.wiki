@@ -10,7 +10,7 @@
 ***
 [Data from events](https://github.com/spkier12/UBDLib/wiki/'message'-and-'ready'-event%3F)
 ***
+[What functions exists to be used?](https://github.com/spkier12/UBDLib/wiki/Functions-you-can-call)
 
 ***
-[What functions exists to be used?](https://github.com/spkier12/UBDLib/wiki/Functions-you-can-call)
 
