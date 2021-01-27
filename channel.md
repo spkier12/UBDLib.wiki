@@ -14,3 +14,8 @@ Returns a channel object
 await ctx.getchannelID(id) 
 ```
 ***
+
+returns a list of channel ids
+````
+await getchannelMsgIDS(channelid: string)
+````
