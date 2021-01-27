@@ -28,10 +28,7 @@ bot.on('ready', async(botdata: any) => {
 ````
 bot.on('message', async(msg: any) => {
 
-    // If message content author id is equal to the bot it then do nothing...
-    if (msg.author.id === botid) return
-
-    // Send a embeded message to a provided channel
+    // Send a msg to a channel
     await ctx.send(msg.channel_id, "My Fancy Message i wanna send")
 })
 ````
