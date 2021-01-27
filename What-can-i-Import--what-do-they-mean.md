@@ -1,6 +1,6 @@
 Example import 
 ````
-import { bot, auth, send, gateway} from 'https://raw.githubusercontent.com/spkier12/UBDLib/main/mod.ts'
+import { bot, ctx, gateway} from 'https://raw.githubusercontent.com/spkier12/UBDLib/main/mod.ts'
 ````
 ***
 
@@ -17,13 +17,13 @@ event and fired off one time and that's it.
 this also get's channel id
 example: 
 ````
-await auth(channelid)
+await ctx.auth(channelid)
 ````
 ***
 
 
 send let's you send either text message or embed or both
-if you write null where it says embed it will only send what's inside "ctx"
+if you write nothing where it says embed it will only send what's inside "ctx"
 ````
     // Send a embeded message to a provided channel
     const embed = {
@@ -36,7 +36,7 @@ if you write null where it says embed it will only send what's inside "ctx"
     }
 
 
-    await send(messagedata.channel_id, "ctx", embed)
+    await ctx.send(msg.channel_id, "ctx", embed)
 ````
 ***
 gateway //This gives you direct access to the gateway to perform stuff however only exported option that is required aswell is example: 
