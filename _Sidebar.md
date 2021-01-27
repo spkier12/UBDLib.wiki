@@ -8,7 +8,7 @@
 ***
 [What do the imports mean?](https://github.com/spkier12/UBDLib/wiki/What-can-i-Import--what-do-they-mean)
 ***
-[What functions exists to be used?](https://github.com/spkier12/UBDLib/wiki/Functions-you-can-call)
+[Channel](https://github.com/spkier12/UBDLib/wiki/channel)
 
 ***
 
