@@ -9,8 +9,8 @@ Ready event is called once the bot is online and fully connected
 
 Message event is called whenever someone writes anything meaningful in discord
 ````
-> bot.on('message', async(messagedata: any, content: string) => {
->     console.log(`${messagedata.author.useranme} wrote ${content}`)
+> bot.on('message', async(msg: any) => {
+>     console.log(`${msg.author.useranme} wrote ${content}`)
 > })
 ````
 ***
