@@ -1,6 +1,6 @@
 To only send a text message write: 
 ```` 
- await send(ChannelIdHere, "My message here", null)
+ await ctx.send(ChannelIdHere, "My message here")
 
 ````
 
@@ -22,6 +22,6 @@ const embed = {
 
 To send a embed only write:
 ````
- await send(ChannelIdHere, "Write nothing here if you don't wanna send msg aswell", embed)
+ await ctx.send(ChannelIdHere, embed)
 ````
 ***
