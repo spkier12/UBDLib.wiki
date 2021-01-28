@@ -5,17 +5,17 @@ On this page you can get every function that has something todo with channel tha
 
 Send a string or embed or both
 ``` 
-await ctx.send(id, string, embed) 
+await call.send(id, string, embed) 
 ```
 ***
 
 Returns a channel object
 ``` 
-await ctx.getchannelID(id) 
+await call.getchannelID(id) 
 ```
 ***
 
-returns a list of channel ids
+Reply to last message send in channel with tagging and a provided message
 ````
-await getchannelMsgIDS(channelid: string)
+await call.reply(string)
 ````
