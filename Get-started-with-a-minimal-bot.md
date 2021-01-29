@@ -1,7 +1,7 @@
 // Import the bot to listen to events, import auth to authenticate to RestAPI, import sendmsg to send simple msg to -
 // provided channel and import gateway so we can login with a provided token
 ````
-import { bot, ctx, gateway} from 'https://raw.githubusercontent.com/spkier12/UBDLib/mod.ts'
+import { bot, call, gateway} from 'https://raw.githubusercontent.com/spkier12/UBDLib/mod.ts'
 ````
 
 Login to the gateway using a provided settings that is available
@@ -24,6 +24,6 @@ On every message give us the messagedata we can listen to and get content
 bot.on('message', async(msg: any) => {
 
     // Send a msg to a channel
-    await ctx.send(msg.channel_id, msg.content)
+    await call.send(msg.channel_id, msg.content)
 })
 ````
